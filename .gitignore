@@ -1,0 +1,23 @@
+# ---------------------------------------------------------------------------
+# Copyrighted sources: kept LOCAL ONLY, never committed (owner decision 2026-12-03).
+# The working copies stay in this folder; sources_md/_index.md still lists them.
+# ---------------------------------------------------------------------------
+
+# Original PDFs (copyrighted or licence unknown)
+sources_pdf/100think.pdf
+sources_pdf/50 Philosophy Ideas You Really Need To Know PDF.pdf
+sources_pdf/jpl201501.pdf
+sources_pdf/Philosophy 101_*.pdf
+
+# Markdown conversions of those PDFs
+sources_md/stokes_*.md
+sources_md/kleinman_*.md
+sources_md/bookey-*.md
+sources_md/janning_*.md
+
+# OS / editor clutter
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp
+~$*
