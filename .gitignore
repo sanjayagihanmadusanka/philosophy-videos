@@ -1,23 +1,40 @@
-# ---------------------------------------------------------------------------
-# Copyrighted sources: kept LOCAL ONLY, never committed (owner decision 2026-12-03).
-# The working copies stay in this folder; sources_md/_index.md still lists them.
-# ---------------------------------------------------------------------------
+# This public repo holds the pipeline CODE only.
+# Sources, scripts, character art, music and renders stay local.
 
-# Original PDFs (copyrighted or licence unknown)
-sources_pdf/100think.pdf
-sources_pdf/50 Philosophy Ideas You Really Need To Know PDF.pdf
-sources_pdf/jpl201501.pdf
-sources_pdf/Philosophy 101_*.pdf
+# Source texts and originals (PDF / HTML / EPUB / converted Markdown)
+/sources_pdf/
+/sources_md/
+*.pdf
 
-# Markdown conversions of those PDFs
-sources_md/stokes_*.md
-sources_md/kleinman_*.md
-sources_md/bookey-*.md
-sources_md/janning_*.md
+# Project docs (master prompt, run template, character bible, rig manifests)
+/PRD.md
+/genration-prompt.md
+/characters/
 
-# OS / editor clutter
+# Per-video packages, audio, lip-sync, previews and renders
+/videos/
+*.mp4
+*.mov
+
+# Media resources (music, background previews, voice tests)
+/music/
+/backgrounds/
+/voice-tests/
+remotion/public/
+
+# Kokoro model files (download them; see README)
+/models/
+
+# Node / Remotion
+node_modules/
+remotion/out/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# OS / editor
 .DS_Store
 Thumbs.db
-desktop.ini
-*.tmp
-~$*
+.vscode/

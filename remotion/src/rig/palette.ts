@@ -1,0 +1,31 @@
+// Colours from characters/character-bible.md (Section 2), sampled from the master sheet.
+export const C = {
+  ink: "#1A0F09", // outlines (bible: warm near-black #090402, slightly lifted for anti-aliasing)
+  stick: "#090402", // stick-line neck, arms and legs
+  skin: "#FDC68C",
+  skinShade: "#E8A970",
+  hair: "#4B3323",
+  hairDark: "#2A170F",
+  hairLight: "#7A5C42",
+  beard: "#4E3423",
+  tunic: "#F9E0B8",
+  tunicShade: "#EBCB9A",
+  tunicFold: "#BB8F63",
+  cloak: "#8B2720",
+  cloakMid: "#7A221B",
+  cloakDeep: "#49140F",
+  brooch: "#D18026",
+  broochDark: "#8A4A12",
+  belt: "#AE7043",
+  sandal: "#CB9E73",
+  strap: "#6B492E",
+  eyeWhite: "#FFF8EC",
+  mouth: "#3A1410",
+  teeth: "#FFF4E0",
+  tongue: "#B8483F",
+  parchment: "#FBEBD2",
+  scroll: "#F1DDB2",
+  scrollShade: "#D9B77F",
+  stone: "#B9A88E",
+  stoneShade: "#8F7E66",
+};
